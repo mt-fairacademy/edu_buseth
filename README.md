@@ -1,1 +1,1 @@
-# edu_buseth
+# fair_edu_buseth
